@@ -1,0 +1,22 @@
+# Compiled files
+*.class
+target/
+dependency-reduced-pom.xml
+
+# IDE files
+.settings/
+.project
+.classpath
+*.iml
+.idea/
+.vscode/
+*.prefs
+
+# Database credentials and API keys
+src/main/resources/config.properties
+config.properties
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
